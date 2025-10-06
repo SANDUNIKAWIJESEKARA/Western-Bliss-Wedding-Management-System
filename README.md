@@ -1,2 +1,1 @@
-# Western-Bliss-Wedding-Management-System
-MERN Project
+# Western-Bliss---Wedding-Management-System
